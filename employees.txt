@@ -1,0 +1,10 @@
+Nombre: João Silva, Email: joao@empresa.com, Edad: 30, Salário: 4500.0
+Nombre: Maria Santos, Email: maria@empresa.com, Edad: 28, Salário: 4200.0
+Nombre: Carlos Oliveira, Email: carlos@empresa.com, Edad: 35, Salário: 5500.0
+Nombre: Ana Pereira, Email: ana@empresa.com, Edad: 32, Salário: 4800.0
+Nombre: Pedro Costa, Email: pedro@empresa.com, Edad: 40, Salário: 6000.0
+Nombre: Juliana Almeida, Email: juliana@empresa.com, Edad: 27, Salário: 4300.0
+Nombre: Fernando Gomes, Email: fernando@empresa.com, Edad: 22, Salário: 1500.0
+Nombre: Camila Ribeiro, Email: camila@empresa.com, Edad: 23, Salário: 1800.0
+Nombre: Lucas Martins, Email: lucas@empresa.com, Edad: 21, Salário: 1900.0
+Nombre: Patrícia Nunes, Email: patricia@empresa.com, Edad: 24, Salário: 2000.0
